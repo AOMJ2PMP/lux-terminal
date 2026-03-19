@@ -1,0 +1,83 @@
+{
+  "bio": {
+    "name": "lux",
+    "role": "creative developer & data storyteller",
+    "tagline": "building things that move, breathe, and make you feel something",
+    "location": "earth",
+    "description": "I work at the intersection of code and visual communication — data visualizations, interactive stories, and experiences that make complex ideas tangible. Currently obsessed with D3.js, SvelteKit, and generative systems."
+  },
+  "projects": [
+    {
+      "pid": "1337",
+      "user": "lux",
+      "cpu": "12.4",
+      "mem": "3.2",
+      "vsz": "49152",
+      "rss": "8192",
+      "stat": "Ss",
+      "started": "Jan12",
+      "name": "happiness-equation",
+      "description": "D3.js + SvelteKit data story on World Happiness Report — scatter plots, step narration",
+      "url": "https://github.com/AOMJ2PMP/happiness-equation"
+    },
+    {
+      "pid": "2048",
+      "user": "lux",
+      "cpu": "8.1",
+      "mem": "5.7",
+      "vsz": "65536",
+      "rss": "12288",
+      "stat": "S+",
+      "started": "Feb03",
+      "name": "cartography-of-sleep",
+      "description": "Deck.gl globe visualizing global sleep pattern datasets across 80+ countries",
+      "url": "#"
+    },
+    {
+      "pid": "3141",
+      "user": "lux",
+      "cpu": "0.0",
+      "mem": "1.1",
+      "vsz": "20480",
+      "rss": "2048",
+      "stat": "T",
+      "started": "Mar01",
+      "name": "signal-loss",
+      "description": "Generative audio-reactive visuals built on Web Audio API and WebGL shaders",
+      "url": "#"
+    },
+    {
+      "pid": "4096",
+      "user": "lux",
+      "cpu": "22.9",
+      "mem": "9.4",
+      "vsz": "131072",
+      "rss": "24576",
+      "stat": "R+",
+      "started": "Mar18",
+      "name": "archipelago",
+      "description": "Multi-panel scatter + geo map exploring island biodiversity and ecosystem fragility",
+      "url": "#"
+    }
+  ],
+  "skills": [
+    { "name": "svelte",       "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "d3.js",        "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "deck.gl",      "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "webgl",        "perms": "rw-r--r--", "type": "file" },
+    { "name": "css",          "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "node.js",      "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "python",       "perms": "rw-r--r--", "type": "file" },
+    { "name": "data-viz",     "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "motion",       "perms": "rw-r--r--", "type": "file" },
+    { "name": "figma",        "perms": "rw-r--r--", "type": "file" },
+    { "name": "git",          "perms": "rwxr-xr-x", "type": "dir" },
+    { "name": "generative",   "perms": "rw-r--r--", "type": "file" }
+  ],
+  "contact": [
+    { "key": "github",   "val": "github.com/AOMJ2PMP",          "url": "https://github.com/AOMJ2PMP" },
+    { "key": "email",    "val": "hello@lux.dev",                 "url": "mailto:hello@lux.dev" },
+    { "key": "twitter",  "val": "@lux_builds",                   "url": "#" },
+    { "key": "location", "val": "open to remote / relocation",   "url": null }
+  ]
+}

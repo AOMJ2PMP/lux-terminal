@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg:       #2A2A2E;
+  --teal:     #2ECFBE;
+  --teal-dim: #1a8a82;
+  --white:    #E8E8E8;
+  --muted:    #6B6B7A;
+  --red:      #FF5F57;
+  --yellow:   #FEBC2E;
+  --green:    #28C840;
+  --font:     'Fira Code', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: #1a1a1e;
+  color: var(--white);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* CRT wrapper — only element allowed a border-radius */
+.crt-wrapper {
+  border-radius: 12px !important;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 2px #111,
+    0 0 40px rgba(46, 207, 190, 0.08),
+    0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.crt-wrapper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 60%, rgba(0, 0, 0, 0.55) 100%);
+  pointer-events: none;
+  z-index: 100;
+}
+
+/* Scan-line boot overlay */
+@keyframes scandown {
+  from { top: -100%; }
+  to   { top: 110%; }
+}
+
+.scan-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(46, 207, 190, 0.12) 50%,
+    transparent 100%
+  );
+  animation: scandown 0.8s ease-in forwards;
+  z-index: 50;
+  pointer-events: none;
+}
+
+/* Blinking cursor */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+.blink {
+  animation: blink 1s step-end infinite;
+  display: inline-block;
+}
